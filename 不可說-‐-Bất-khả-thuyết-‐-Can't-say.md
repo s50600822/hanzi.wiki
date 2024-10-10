@@ -100,7 +100,7 @@ In a single moment, recognizing the truth and falsehood.
 
 成妖成佛有何差  
 thành yêu thành phật hữu hà sai  
-Why would it matter being a demon or buddha.
+Why should it matter being a demon or buddha.
 
 心中坐蓮花  
 tâm trung toạ liên hoa  
