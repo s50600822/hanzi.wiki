@@ -3,7 +3,7 @@ hoa dĩ lạc đôi tích phàm trần đích lương bạc
 The flowers have fallen, piling up the cold indifference of mundane dust.
 
 隨著風 仿若不留痕而過  
-tuỳ trước phong phỏng như bất lưu ngân mà qua
+tuỳ trước phong phỏng như bất lưu ngân mà qua  
 Following the wind, as if leaving no trace behind.  
 
 借時間一滴筆墨  
