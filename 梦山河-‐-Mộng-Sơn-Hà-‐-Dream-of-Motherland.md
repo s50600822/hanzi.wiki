@@ -47,7 +47,7 @@ thiết mã chiến ca hướng vân đoàn
 Iron horses and war songs soar towards the clouds.
 
 只為那一句無憾  
-chỉ vi nà nhất cú vô hám  
+chỉ vi nà nhất câu vô hám  
 Just for that one line of "no regrets."
 
 生死局不破不還  
