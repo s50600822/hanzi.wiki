@@ -12,11 +12,11 @@ can't say.
  
 無貪嗔憑何定奪善惡  
 vô tham-sân bằng hà định đoạt thiện-ác  
-Without greed or anger, how can one judge good and evil?
+Without greed or hatred, how'd one weight good or evil?
  
 因或果  
 nhân hoặc quả  
-Cause or effect.  
+Whether it's cause or effect.  
 
 斷崖邊開出花  
 đoạn nhai biên khai xuất hoa  
@@ -24,7 +24,8 @@ A flower blooms on the edge of a cliff.
 
 在銅鏡下  
 tại đồng kính hạ  
-Under the bronze mirror.  
+Under the bronze mirror. 
+(In Chinese myth, bronze mirror reveals one's true form) 
 
 應是那靈魂度我  
 ưng thị na linh hồn độ ngã  
