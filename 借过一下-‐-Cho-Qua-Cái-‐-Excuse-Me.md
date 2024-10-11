@@ -60,11 +60,11 @@ As the wise man said, every heart has its flaws.
 
 潇洒不是不怕 是愿付出代价  
 tiêu sái bất thị bất phạ thị nguyện phủ xuất đại giá  
-Being carefree doesn’t mean not being afraid, it means being willing to pay the price.
+Stoic doesn’t mean without fear, it means being willing to pay the price.
 
 权衡利弊后 仍守对与错  
 toàn hành lợi tệ nhưng thủ đối dữ thác  
-Weighing the pros and cons, still adhere to what is right and wrong.
+Weighing the pros and cons, still decide to distinguish right from wrong.
 
 谢过赐教的话 路借过一下  
 tạ quá tứ giáo đích thuyết lộ quá nhất hạ  
