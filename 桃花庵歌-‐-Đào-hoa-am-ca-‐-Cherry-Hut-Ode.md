@@ -1,9 +1,10 @@
 桃花塢裏桃花庵  
 Táohuā wù lǐ táohuā ān,  
+Đào hoa ô lí đào hoa am
 In the Peach Blossom Valley, there is a Peach Blossom Hut,
 
 桃花庵裏桃花仙  
-Táohuā ān lǐ táohuā xiān  
+Táohuā ān lǐ táohuā xiān
 Inside the Peach Blossom Hut lives a Peach Blossom Immortal.
 
 桃花仙人種桃樹  
