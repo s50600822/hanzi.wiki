@@ -59,7 +59,7 @@ nhậm niên tuế tinh di đẩu chuyển
 Let the stars shift and the years turn.
 
 山河盡處人不散  
-sơn hà tận nhân bất tán  
+sơn hà tận xứ nhân bất tán  
 Even at the ends of the mountains and rivers, we will not be parted.
 
 穿越狼煙 再與你相伴  
