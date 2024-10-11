@@ -78,7 +78,7 @@ White robes crossing the swamp, romance in the midst of worldliness.
 tri tâm hữu sở ái bất canh cải  
 The heart knows its love, and will not change.
 
-人见过明暗 若天真犹在
+人见过明暗 若天真犹在  
 nhân kiến quá minh ám nhược thiên chân do tại  
 Having seen light and darkness, if innocence still remains…
 
