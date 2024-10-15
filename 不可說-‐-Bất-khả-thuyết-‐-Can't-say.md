@@ -65,7 +65,7 @@ Whether demon or monster, I am not afraid.
 
 屠刀都放下  
 đồ đao đô phóng hạ  
-All killing means forfeited.
+forfeit the killing mean.
 
 影婆娑  
 ảnh bà sa  
