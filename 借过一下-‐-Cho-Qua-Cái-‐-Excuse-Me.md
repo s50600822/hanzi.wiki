@@ -64,7 +64,7 @@ Stoic doesn’t mean without fear, it means being willing to pay the price.
 
 权衡利弊后 仍守对与错  
 toàn hành lợi tệ nhưng thủ đối dữ thác  
-Weighing the pros and cons, still decide to distinguish right from wrong.
+Weighing the pros and cons, still defend right from wrong.
 
 谢过赐教的话 路借过一下  
 tạ quá tứ giáo đích thuyết lộ quá nhất hạ  
