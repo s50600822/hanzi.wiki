@@ -33,7 +33,7 @@ Perhaps it is the soul guiding me.
 
 聽啊是善意在回答  
 thính ah thị thiện ý tại hồi đáp  
-Listen, it is kindness that answers.  
+Listen, kindness begets kindness.  
 
 多溫柔獠牙何懼怕  
 đa ôn nhu liêu nha hà cự phạ  
