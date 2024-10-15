@@ -53,7 +53,7 @@ Look, forging the years with warmth of the body.
 
 這坎坷凡塵美如畫  
 giá khảm khả phàm trần mĩ như hoạ  
-These difficult mortal experiences are as beautiful as an art.  
+Life challenges can be beautiful as a canvas.  
 
 人間日月光華 皆如塵埃颯沓  
 nhân gian nhật nguyệt quang hoa giai như trần ai táp đạp  
