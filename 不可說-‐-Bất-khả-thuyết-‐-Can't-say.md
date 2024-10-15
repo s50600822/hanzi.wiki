@@ -53,11 +53,11 @@ Look, forging the years with warmth of the body.
 
 這坎坷凡塵美如畫  
 giá khảm khả phàm trần mĩ như hoạ  
-Life challenges can be beautiful as a canvas.  
+Life struggling can be beautiful as a canvas.  
 
 人間日月光華 皆如塵埃颯沓  
 nhân gian nhật nguyệt quang hoa giai như trần ai táp đạp  
-The brilliance of the sun and moon in the human world is like fleeting dust.
+Sun,moon,man,beauty all are like fleeting dust.
 
 是妖是魔我不怕  
 thị yêu thị ma ngã bất phạ  
