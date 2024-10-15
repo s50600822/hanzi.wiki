@@ -61,7 +61,7 @@ Sun,moon,man,beauty all are like fleeting dust.
 
 是妖是魔我不怕  
 thị yêu thị ma ngã bất phạ  
-Whether demon or monster, I am not afraid.
+Whether demon or monster, I fear not.
 
 屠刀都放下  
 đồ đao đô phóng hạ  
