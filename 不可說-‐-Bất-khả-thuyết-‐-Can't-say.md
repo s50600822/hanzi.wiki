@@ -69,7 +69,7 @@ forfeit the killing mean.
 
 影婆娑  
 ảnh bà sa  
-Shadows flicker and sway.
+Flickering shadow.
 
 歸程有魃魈魁鬾是非伴口舌  
 quy trình hữu bạt tiêu khôi kí thị phi bạn khẩu thiệt  
