@@ -114,7 +114,7 @@ Scattering loneliness across the mountains and rivers?
 
 何催走马行棹  
 Hé cuī zǒu mǎ xíng zhào  
-What urges the rider to drive his boat,
+What urges the rider to drift,
 
 令游子 老在烟波  
 Lìng yóu zǐ lǎo zài yān bō  
