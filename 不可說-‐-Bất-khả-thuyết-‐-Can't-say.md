@@ -73,7 +73,7 @@ Flickering shadow.
 
 歸程有魃魈魁鬾是非伴口舌  
 quy trình hữu bạt tiêu khôi kí thị phi bạn khẩu thiệt  
-On the return journey, there are spirits and demons, accompanied by gossip and disputes.
+On the way back, spirits and demons, accompanied by gossip and disputes.
 
 雨將落  
 vũ tương lạc  
@@ -81,7 +81,7 @@ The rain is about to fall.
 
 無執念如何分辨對錯  
 vô chấp niệm như hà phân biện đối thác  
-Without attachment, how can one distinguish right from wrong?  
+Without attachment, would there be principles?  
 
 你和我  
 nhĩ hoà ngã  
