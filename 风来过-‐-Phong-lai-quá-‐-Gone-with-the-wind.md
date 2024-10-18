@@ -122,10 +122,10 @@ aging the traveller among the mist?
 
 何凉杯酒温热  
 Hé liáng bēi jiǔ wēn rè  
-how the tea's gone cold
+how the warm tea's gone cold
 
 不如奉君斟酌  
-Bù rú fèng jūn zhēn zhuó  
+bù rú fèng jūn zhēn zhuó  
 unlike how it was meant for thee...
 
 别追问 平生无可奈何  
