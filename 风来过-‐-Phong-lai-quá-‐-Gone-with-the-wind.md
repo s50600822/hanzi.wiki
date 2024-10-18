@@ -91,64 +91,51 @@ The boats that once crowded the pier have scattered, symbolizing separation and 
 却聚起他诗文里曲折  
 Què jù qǐ tā shī wén lǐ qū zhé  
 Yet they gather in the twists and turns of his poetry.
-Though the boats are gone, their spirit lingers in the complex lines of his poetry, showing how memories and emotions can live on through art.
 
 身如飞蓬 向远天漂泊  
 Shēn rú fēi péng xiàng yuǎn tiān piāo bó  
 His body drifts like tumbleweed, wandering toward distant skies,
-His body, like a tumbleweed, drifts aimlessly toward the distant horizon, a symbol of rootlessness and wandering through life.
 
 终化一抔尘于故土长卧  
 Zhōng huà yī póu chén yú gù tǔ cháng wò
 And in the end, he turns into a handful of dust, resting forever in his homeland.
-In the end, he returns to his homeland, becoming a handful of dust, resting eternally, symbolizing death and the final return to one's origins.
 
 何送群雁过影  
 Hé sòng qún yàn guò yǐng  
 What sends the flock of geese passing by,
-What causes the geese to fly overhead, casting their shadows on the ground, bringing with them the passage of time?
 
 衔来信中秋色  
 Xián lái xìn zhōng qiū sè  
 Bringing the colors of autumn in their letters,
-The geese carry the colors of autumn in their wings, a metaphor for the changing seasons and the passage of time.
 
 洒落寂寞满山河  
 Sǎ luò jì mò mǎn shān hé  
 Scattering loneliness across the mountains and rivers?
-The geese leave behind a sense of solitude that falls over the mountains and rivers, evoking feelings of isolation and distance.
 
 何催走马行棹  
 Hé cuī zǒu mǎ xíng zhào  
 What urges the rider to drive his boat,
-What compels the traveler to move forward, urging him on in his journey?
 
 令游子 老在烟波  
 Lìng yóu zǐ lǎo zài yān bō  
-Causing the traveler to grow old amidst the mist and waves?
-The traveler, lost in the mist and waves, grows old along his journey, a metaphor for aging in the course of life’s uncertainties.
+aging the traveller among the mist?
 
 何凉杯酒温热  
 Hé liáng bēi jiǔ wēn rè  
-What chills the cup of wine that once was warm,
-What caused the once warm cup of wine to grow cold, reflecting the loss of warmth or connection over time?
+how the tea's gone cold
 
 不如奉君斟酌  
 Bù rú fèng jūn zhēn zhuó  
-Instead of serving it to you to drink?
-Perhaps it is better not to serve the wine, as it has already grown cold, symbolizing missed opportunities or lost moments of warmth and connection.
+unlike how it was meant for thee...
 
 别追问 平生无可奈何  
 Bié zhuī wèn píng shēng wú kě nài hé  
 Do not ask why life is full of helplessness,
-Don’t question why life feels full of helplessness or frustration; such feelings are part of the human experience.
 
 醉后言 往日不过只是风来过  
 Zuì hòu yán wǎng rì bù guò zhǐ shì fēng lái guò  
 For after all, yesterday was only like the wind that came and went.
-In the end, after everything has passed, yesterday is as fleeting as the wind, a reminder that all things, no matter how important they seem, are transient.
 
 春冰无痕  
 Chūn bīng wú hén  
 Spring ice leaves no trace.
-The final line repeats the opening image of spring ice that melts without leaving a trace, returning to the theme of impermanence and the quiet disappearance of all things over time.
