@@ -40,7 +40,7 @@ What plays the old flute from the mountains of the past,
 
 为行人 送去离歌  
 Wèi xíng rén sòng qù lí gē  
-Sending parting songs to the traveler?
+Sending parting songs to the traveler
 
 何摇金铃忽响  
 Hé yáo jīn líng hū xiǎng  
@@ -101,7 +101,7 @@ What urges the rider to drift,
 
 令游子 老在烟波  
 Lìng yóu zǐ lǎo zài yān bō  
-aging the traveller among the mist?
+aging the traveller among the mist
 
 何凉杯酒温热  
 Hé liáng bēi jiǔ wēn rè  
