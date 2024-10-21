@@ -105,15 +105,15 @@ aging the traveller among the mist?
 
 何凉杯酒温热  
 Hé liáng bēi jiǔ wēn rè  
-how the warm tea's gone cold
+how the warm wine's gone cold
 
 不如奉君斟酌  
 bù rú fèng jūn zhēn zhuó  
-unlike how it was meant for thee...
+unlike how I poured it for us...
 
 别追问 平生无可奈何  
 Bié zhuī wèn píng shēng wú kě nài hé  
-Do not ask why life is full of helplessness,
+Stop asking why life is full of helplessness,
 
 醉后言 往日不过只是风来过  
 Zuì hòu yán wǎng rì bù guò zhǐ shì fēng lái guò  
