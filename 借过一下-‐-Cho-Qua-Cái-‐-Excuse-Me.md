@@ -39,16 +39,16 @@ nhượng ngã đãi tuý nhất trường điện đường chi thượng bội
 Let me get drunk once, in the hall, reciting a few idle poems.
 
 让我穿白衣裳 过疯人巷 去泥潭捞月光  
-nhượng ngã xuyên bạch y thường quá phong nhân hạng khứ nê đàm lạo nguyệt quang  
+nhượng ngã xuyên bạch y, thường quá phong nhân hạng, khứ nê đàm lạo nguyệt quang  
 Let me wear white, walk through the alley of madmen, and scoop up moonlight from the swamp.
 
 望大人们见谅 提点的话 我懂也不想装  
-vọng dại nhân môn kiến kinh đề điểm đích thuyết ngã đổng dã bất tưởng trang  
+vọng đại nhân môn kiến kinh đề điểm đích thuyết ngã đổng dã bất tưởng trang  
 I hope the elders understand, I understand the advice, but I don't want to pretend.
 
 世人寻黄金乡 我找月亮 何必同往  
 thế nhân tầm hoàng kim hương ngã trảo nguyệt lượng hứa bì đồng vãng  
-While others search for the golden land, I search for the moon. Why must we go together?
+Others search for the golden land, I search for the moon. Why must we go together?
 
 话谢过 路借过 你是你 我是我  
 thuyết tạ quá lộ tạ quá nhĩ thị nhĩ ngã thị ngã  
