@@ -51,27 +51,27 @@ thế nhân tầm hoàng kim hương ngã trảo nguyệt lượng hứa bì đ�
 Others search for the golden land, I search for the moon. Why must we go together?
 
 话谢过 路借过 你是你 我是我  
-thuyết tạ quá lộ tạ quá nhĩ thị nhĩ ngã thị ngã  
+thuyết tạ quá lộ tạ quá, nhĩ thị nhĩ, ngã thị ngã  
 Words of thanks, stepping aside, you are you, I am me.
 
 诚如先生所说 每颗心都有瑕  
-thành như tiên sinh sở thuyết mỗi khoả tâm đô hữu hà  
+thành như tiên sinh sở thuyết, mỗi khoả tâm đô hữu hà  
 As the wise man said, every heart has its flaws.
 
 潇洒不是不怕 是愿付出代价  
-tiêu sái bất thị bất phạ thị nguyện phủ xuất đại giá  
-Stoic doesn’t mean without fear, it means being willing to pay the price.
+tiêu sái bất thị bất phạ, thị nguyện phủ xuất đại giá  
+Stoic doesn’t mean without fear, but being willing to pay the price.
 
 权衡利弊后 仍守对与错  
 toàn hành lợi tệ nhưng thủ đối dữ thác  
 Weighing the pros and cons, still defend right from wrong.
 
 谢过赐教的话 路借过一下  
-tạ quá tứ giáo đích thuyết lộ quá nhất hạ  
+tạ quá tứ giáo đích thuyết, lộ quá nhất hạ  
 Thanks for the lesson, but let me pass through.
 
 白衣过泥潭 世故里浪漫  
-bạch y quá nê đàm thế cố lí lãng mạn  
+bạch y quá nê đàm, thế cố lí lãng mạn  
 White robes crossing the swamp, romance in the midst of worldliness.
 
 知心有所爱 不更改  
