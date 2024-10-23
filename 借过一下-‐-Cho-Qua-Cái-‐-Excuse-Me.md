@@ -60,7 +60,7 @@ As the wise man said, every heart has its flaws.
 
 潇洒不是不怕 是愿付出代价  
 tiêu sái bất thị bất phạ, thị nguyện phủ xuất đại giá  
-Stoic doesn’t mean without fear, but being willing to pay the price.
+Being stoic doesn’t mean being without fear, but rather being willing to pay the price.
 
 权衡利弊后 仍守对与错  
 toàn hành lợi tệ nhưng thủ đối dữ thác  
