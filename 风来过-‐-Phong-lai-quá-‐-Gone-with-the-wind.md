@@ -123,7 +123,7 @@ Stop asking why life is full of helplessness,
 醉后言 往日不过只是风来过  
 Zuì hòu yán wǎng rì bù guò zhǐ shì fēng lái guò  
 tuý hậu ngôn vãng nhật bất quá chỉ thị phong lai quá  
-For after all, our drunk talk that day is just like the passing wind  
+For after all, our drunk talk that day was just like the passing wind  
 
 春冰无痕  
 Chūn bīng wú hén  
