@@ -117,7 +117,7 @@ unlike how I poured it for us...
 
 别追问 平生无可奈何  
 Bié zhuī wèn píng shēng wú kě nài hé   
-bật truy vấn bình sinh vô khả nại hà  
+biệt truy vấn bình sinh vô khả nại hà  
 Stop asking why life is full of helplessness,
 
 醉后言 往日不过只是风来过  
