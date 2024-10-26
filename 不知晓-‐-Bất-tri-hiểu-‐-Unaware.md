@@ -26,7 +26,7 @@ could not hear, from the window, the indescribable yearning melody.
 水不见 不曾见 绿消红  
 Shuǐ bù jiàn bù céng jiàn lǜ xiāo hóng  
 Thuỷ bất kiến, bất từng kiến lục tiêu hồng  
-he river flows, clueless to the changing of the seasons
+The river flows, clueless to the changing of the seasons
 
 霜不知  
 Shuāng bù zhī  
