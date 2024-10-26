@@ -80,7 +80,7 @@ Shēn rú fēi péng xiàng yuǎn tiān piāo bó
 His body drifts like tumbleweed, wandering toward distant skies,
 
 终化一抔尘于故土长卧  
-Zhōng huà yī póu chén yú gù tǔ cháng wò
+Zhōng huà yī póu chén yú gù tǔ cháng wò  
 And in the end, he turns into a handful of dust, resting forever in his homeland.
 
 何送群雁过影  
