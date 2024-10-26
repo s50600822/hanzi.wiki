@@ -97,28 +97,33 @@ Scattering loneliness across the mountains and rivers?
 
 何催走马行棹  
 Hé cuī zǒu mǎ xíng zhào  
+hà thôi tầu mã hành chèo  
 What urges the rider to drift,
 
 令游子 老在烟波  
-Lìng yóu zǐ lǎo zài yān bō  
+Lìng yóu zǐ lǎo zài yān bō.  
+linh du tử lão tại yên ba.  
 aging the traveller among the mist
 
 何凉杯酒温热  
 Hé liáng bēi jiǔ wēn rè  
-how the warm wine's gone cold
+hà lãnh bôi tửu ôn nhiệt.   
+how cold, once a warm cup of wine
 
 不如奉君斟酌  
 bù rú fèng jūn zhēn zhuó  
+bất như phụng quân châm chước  
 unlike how I poured it for us...
 
 别追问 平生无可奈何  
-Bié zhuī wèn píng shēng wú kě nài hé  
+Bié zhuī wèn píng shēng wú kě nài hé   
+bật truy vấn bình sinh vô khả nại hà  
 Stop asking why life is full of helplessness,
 
 醉后言 往日不过只是风来过  
 Zuì hòu yán wǎng rì bù guò zhǐ shì fēng lái guò  
-tuý hậu ngôn vãng nhật bất quá chỉ thị phong lai quá 
-For after all, our drunk talk that day is just like the passing wind.
+tuý hậu ngôn vãng nhật bất quá chỉ thị phong lai quá  
+For after all, our drunk talk that day is just like the passing wind  
 
 春冰无痕  
 Chūn bīng wú hén  
