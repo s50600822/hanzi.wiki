@@ -108,7 +108,7 @@ aging the traveller among the mist
 何凉杯酒温热  
 Hé liáng bēi jiǔ wēn rè  
 hà lãnh bôi tửu ôn nhiệt.   
-how cold, once a warm cup of wine
+What stole the warmth from this cup of wine  
 
 不如奉君斟酌  
 bù rú fèng jūn zhēn zhuó  
