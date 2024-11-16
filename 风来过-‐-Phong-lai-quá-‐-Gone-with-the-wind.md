@@ -48,7 +48,7 @@ What rings the golden bell so suddenly,
 
 惊破梦里南柯  
 Jīng pò mèng lǐ nán kē  
-Shattering the dream of the southern branch (a brief and illusory dream)?
+Shattering the dream of the southern branch (梦南柯 refers to an old story about brief and illusory dream)?
 
 别追问 纸上兰因絮果  
 Bié zhuī wèn zhǐ shàng lán yīn xù guǒ  
