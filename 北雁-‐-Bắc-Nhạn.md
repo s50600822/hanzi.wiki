@@ -24,8 +24,10 @@
 
 
 <img width="493" alt="Screenshot 2024-11-16 at 2 15 01 pm" src="https://github.com/user-attachments/assets/815e87ef-05a0-4429-9e08-23c03d90375c">  
+
 "DaoMa, your blade become too slow, can no longer kill the wicked".  
 
 <img width="488" alt="Screenshot 2024-11-16 at 2 15 33 pm" src="https://github.com/user-attachments/assets/abf64e73-9beb-4a68-bbba-199e9c39e8f3">  
+
 "Your blade is useless now". 
 
