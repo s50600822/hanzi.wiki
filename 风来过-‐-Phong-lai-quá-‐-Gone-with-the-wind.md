@@ -45,7 +45,6 @@ Sending parting songs to the traveler
 何摇金铃忽响  
 Hé yáo jīn líng hū xiǎng  
 What rings the golden bell so suddenly,
-What causes the golden bell to ring out suddenly, breaking the stillness and waking one from dreams?
 
 惊破梦里南柯  
 Jīng pò mèng lǐ nán kē  
