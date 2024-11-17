@@ -23,6 +23,9 @@
 
 
 
+https://www.youtube.com/watch?v=0xX0OuedxeE
+
+
 <img width="493" alt="Screenshot 2024-11-16 at 2 15 01 pm" src="https://github.com/user-attachments/assets/815e87ef-05a0-4429-9e08-23c03d90375c">  
 
 "DaoMa, your blade become too slow, can no longer kill the wicked".  
@@ -31,7 +34,3 @@
 
 "Your blade is useless now". 
 
-
-
-
-https://www.youtube.com/watch?v=0xX0OuedxeE
