@@ -2,7 +2,7 @@
 途远 vast landscape  
 走马 horse's gallop  
 狼烟 war blaze  
-朝夕 dawn (til) dust  
+朝夕 dawn to dust  
 命悬 life hangs  
 刀尖 blade’s edge  
 北雁 Northern geese  
