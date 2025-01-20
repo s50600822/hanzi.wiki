@@ -2,7 +2,7 @@
 
 北雁归 秋去 冬来  
 bắc nhạn quy,  thu-khứ,  đông-lai.  
-The northern geese return; autumn departs, winter arrives.
+The northern geese return, autumn departs, winter arrives.
 
 无常勇气犹在  
 Vô thường dũng khí do tại.  
