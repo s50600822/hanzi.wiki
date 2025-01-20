@@ -88,7 +88,7 @@ Trường kiếm vũ, vấn thiên, bất uy nan.
 Waving my sword, questioning the heavens, fearing no challenge.  
 
 离弦箭力拔五岳 冲破九霄云天  
-Li huyền tiễn lực bạt Ngữ Nhạc, xung phá cửu tiêu vân thiên.  
+Li huyền tiễn lực bạt Ngũ Nhạc, xung phá cửu tiêu vân thiên.  
 The released arrow pierces the Five Peaks, breaking through the nine levels of Heaven.
 
 策马扬鞭 何惧迷途艰险 
