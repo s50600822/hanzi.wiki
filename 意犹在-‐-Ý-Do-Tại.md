@@ -1,19 +1,19 @@
 * 犹 ~ Do (do dự - 犹豫) ~ remain
 
 北雁归 秋去 冬来  
-bắc nhạn quy  thu-khứ  đông-lai. 
+bắc nhạn quy  thu-khứ  đông-lai.  
 The northern geese return; autumn departs, winter arrives.
 
 无常勇气犹在  
-Vô thường dũng khí do tại. 
+Vô thường dũng khí do tại.  
 Despite life's unpredictability, courage remains.
 
 西 风烈 不休 凄露一抹残秋  
-Tây phong liệt bất hưu thê vụ nhất mạt tàn Thu. 
+Tây phong liệt bất hưu thê vụ nhất mạt tàn Thu.  
 The western wind blows fiercely, relentless, chilling the remnants of autumn dew.
 
 黄 花落 不甘随 风走  
-Hoàng hoa lạc bất cam tuỳ phong tẩu. 
+Hoàng hoa lạc bất cam tuỳ phong tẩu.  
 The golden flowers fall, unwilling to be carried away by the wind.
 
 风 吹尽 莫伤痛 离愁 忧  
