@@ -1,7 +1,7 @@
 * 犹 ~ Do (do dự - 犹豫) ~ remain
 
 北雁归 秋去 冬来  
-bắc nhạn quy  thu-khứ  đông-lai.  
+bắc nhạn quy,  thu-khứ,  đông-lai.  
 The northern geese return; autumn departs, winter arrives.
 
 无常勇气犹在  
