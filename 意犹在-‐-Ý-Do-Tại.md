@@ -132,7 +132,7 @@ A chest full of lofty ambitions now settles in a dusty courtyard.
 
 
 只待追 马 扬 鞭  
-Chỉ đẳng truy mã giương biên.  
+Chỉ đợi truy mã giương biên.  
 Just one desire - to spur the horse and crack the whip.
 
 雁 归去来 意犹在  
