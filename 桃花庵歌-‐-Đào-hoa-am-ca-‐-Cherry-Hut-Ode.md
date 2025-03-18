@@ -90,7 +90,7 @@ But I laugh at them for not seeing it through.
 
 不見五陵豪傑墓  
 Bù jiàn wǔ líng háojié mù  
-Bất kiến Ngũ Lăng Hào Kiệt mộ.  
+Bất kiến Ngũ Lăng Hào Kiệt mộ  
 Do you not see the Wuling tombs?
 
 無花無酒鋤作田  
