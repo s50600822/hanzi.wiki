@@ -1,26 +1,90 @@
-长空 endless sky  
-途远 vast landscape  
-走马 horse's gallop  
-狼烟 war blaze  
-朝夕 dawn to dust  
-命悬 life hangs  
-刀尖 blade’s edge  
-北雁 Northern geese  
-不归南 won’t return South  
-毋负 fail not
-红颜 beauty  
-满斟 overflowing  
-一斛 one peck  
-华年 prime time  
-山河 motherland  
-零零落 scattered, fallen  
-狐狼可 foxes, wolves can  
-斩虎驱恶 slay tiger, expel evil  
-难说 hard to say  
-旱世甘霖几多 how many drought / sweet rain  
-杯莫停 don't stop pouring  
-何必有我 there's no need for me.  
+长空
+cháng kōng
+endless sky
 
+途远
+tú yuǎn
+vast landscape
+
+走马
+zǒu mǎ
+horse's gallop
+
+狼烟
+láng yān
+war blaze
+
+朝夕
+zhāo xī
+dawn to dust
+
+命悬
+mìng xuán
+life hangs
+
+刀尖
+dāo jiān
+blade’s edge
+
+北雁
+běi yàn
+Northern geese
+
+不归南
+bù guī nán
+won’t return South
+
+毋负
+wú fù
+fail not
+
+红颜
+hóng yán
+beauty
+
+满斟
+mǎn zhēn
+overflowing
+
+一斛
+yī hú
+one peck
+
+华年
+huá nián
+prime time
+
+山河
+shān hé
+motherland
+
+零零落
+líng líng luò
+scattered, fallen
+
+狐狼可
+hú láng kě
+foxes, wolves can
+
+斩虎驱恶
+zhǎn hǔ qū è
+slay tiger, expel evil
+
+难说
+nán shuō
+hard to say
+
+旱世甘霖几多
+hàn shì gān lín jǐ duō
+how many drought / sweet rain
+
+杯莫停
+bēi mò tíng
+don't stop pouring
+
+何必有我
+hé bì yǒu wǒ
+there's no need for me
 
 
 https://www.youtube.com/watch?v=0xX0OuedxeE
