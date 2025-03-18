@@ -7,7 +7,7 @@
 刀尖 blade’s edge  
 北雁 Northern geese  
 不归南 won’t return South  
-毋负 fatigued  
+毋负 fail not
 红颜 beauty  
 满斟 overflowing  
 一斛 one peck  
