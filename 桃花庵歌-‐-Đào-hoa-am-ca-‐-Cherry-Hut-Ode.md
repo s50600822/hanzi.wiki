@@ -24,17 +24,18 @@ Tửu tỉnh chỉ tại hoa tiền tọa
 When sober, he sits in front of the flowers,
 
 酒醉還來花下眠  
-Jiǔ zuì hái lái huā xià mián.
-Tửu tỉnh chỉ tại hoa tiền tọa.  
+Jiǔ zuì hái lái huā xià mián.  
+Tửu túy hoàn lai hoa hạ miên.  
 When drunk, he comes back to sleep beneath the flowers.
 
 半醒半醉日復日  
-Bàn xǐng bàn zuì rì fù rì,
+Bàn xǐng bàn zuì rì fù rì,  
 Bán tỉnh bán túy nhật phục nhật.  
 Half sober, half drunk, day after day,
 
 花落花開年復年  
 Huā luò huā kāi nián fù nián.  
+Hoa lạc hoa khai niên phục niên. 
 As flowers fall and bloom, year after year.
 
 但願老死花酒間  
