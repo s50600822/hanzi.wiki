@@ -16,17 +16,17 @@ The Peach Blossom Immortal plants peach trees,
 又摘桃花換酒錢  
 Yòu zhāi táohuā huàn jiǔ qián  
 Lại hái đào hoa hoán tửu tiền.  
-And picks peach blossoms to exchange for money to buy wine.
+And picks peach blossoms to exchange for wine coin.
 
 酒醒只在花前坐  
 Jiǔ xǐng zhǐ zài huā qián zuò  
 Tửu tỉnh chỉ tại hoa tiền tọa   
-When sober, he sits in front of the flowers,
+When sober, sit in front of the flowers,
 
 酒醉還來花下眠  
 Jiǔ zuì hái lái huā xià mián.  
 Tửu túy hoàn lai hoa hạ miên.  
-When drunk, he comes back to sleep beneath the flowers.
+When drunk, come sleep beneath the flowers.
 
 半醒半醉日復日  
 Bàn xǐng bàn zuì rì fù rì,  
@@ -41,7 +41,7 @@ Flowers fall, flowers bloom, year after year.
 但願老死花酒間  
 Dàn yuàn lǎo sǐ huā jiǔ jiān  
 Đãn nguyện lão tử hoa tửu gian.  
-I wish to grow old and die among the flowers and wine,
+Only wish to grow old and die among the flowers and wine,
 
 不願鞠躬車馬前  
 Bù yuàn jūgōng chē mǎ qián  
