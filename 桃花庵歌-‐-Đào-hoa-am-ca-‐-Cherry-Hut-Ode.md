@@ -97,3 +97,7 @@ Do you not see the Wuling tombs?
 Wú huā wú jiǔ chú zuò tián   
 Vô hoa, vô tửu, sừu tá điền   
 no flowers no wine, becoming plowing fields.
+
+https://www.youtube.com/watch?v=uz0pO1lk4Uk
+
+Similar to Ozymandias: https://www.youtube.com/watch?v=sPlSH6n37ts
