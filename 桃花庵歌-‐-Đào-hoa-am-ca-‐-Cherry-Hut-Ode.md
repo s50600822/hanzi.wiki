@@ -5,21 +5,22 @@ In the Peach Blossom Valley, there is a Peach Blossom Hut,
 
 桃花庵裏桃花仙  
 Táohuā ān lǐ táohuā xiān. 
-Đào hoa am lí đào hoa tiên. 
+Đào hoa am lí đào hoa tiên.  
 Inside the Peach Blossom Hut lives a Peach Blossom Immortal.  
 
 桃花仙人種桃樹  
 Táohuā xiānrén zhòng táoshù  
-Đào hoa tiên nhân trồng đào thụ. 
+Đào hoa tiên nhân trồng đào thụ.  
 The Peach Blossom Immortal plants peach trees,
 
 又摘桃花換酒錢  
 Yòu zhāi táohuā huàn jiǔ qián  
+Lại hái đào hoa hoán tửu tiền.  
 And picks peach blossoms to exchange for money to buy wine.
 
 酒醒只在花前坐  
 Jiǔ xǐng zhǐ zài huā qián zuò  
-Lại hái đào hoa hoán tửu tiền.  
+Tửu tỉnh chỉ tại hoa tiền tọa   
 When sober, he sits in front of the flowers,
 
 酒醉還來花下眠  
@@ -29,12 +30,11 @@ When drunk, he comes back to sleep beneath the flowers.
 
 半醒半醉日復日  
 Bàn xǐng bàn zuì rì fù rì,
-Tửu túy hoàn lai hoa hạ miên.  
+Bán tỉnh bán túy nhật phục nhật.  
 Half sober, half drunk, day after day,
 
 花落花開年復年  
 Huā luò huā kāi nián fù nián.  
-Bán tỉnh bán túy nhật phục nhật.  
 As flowers fall and bloom, year after year.
 
 但願老死花酒間  
