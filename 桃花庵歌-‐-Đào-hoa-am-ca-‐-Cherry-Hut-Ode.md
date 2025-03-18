@@ -73,8 +73,8 @@ But I laugh at them for not seeing through it all.
 
 不見五陵豪傑墓  
 Bù jiàn wǔ líng háojié mù  
-Do you not see the tombs of the heroes of Wuling?
+Do you not see the Wuling tombs?
 
 無花無酒鋤作田  
 Wú huā wú jiǔ chú zuò tián  
-Without flowers or wine, they are now plowing fields.
+no flowers no wine, now a plowing fields.
