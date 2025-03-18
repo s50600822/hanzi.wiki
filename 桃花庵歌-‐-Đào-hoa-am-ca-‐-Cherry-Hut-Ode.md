@@ -35,53 +35,65 @@ Half sober, half drunk, day after day,
 
 花落花開年復年  
 Huā luò huā kāi nián fù nián.  
-Hoa lạc hoa khai niên phục niên. 
-As flowers fall and bloom, year after year.
+Hoa lạc hoa khai niên phục niên.  
+Flowers fall, flowers bloom, year after year.
 
 但願老死花酒間  
 Dàn yuàn lǎo sǐ huā jiǔ jiān  
+Đãn nguyện lão tử hoa tửu gian.  
 I wish to grow old and die among the flowers and wine,
 
 不願鞠躬車馬前  
 Bù yuàn jūgōng chē mǎ qián  
+Bất nguyện cúc cung xa mã tiền.  
 Rather than bowing before carriages and horses.
 
 車塵馬足貴者趣  
 Chē chén mǎ zú guì zhě qù  
-The dust of carriages and the hooves of horses are the pursuits of the rich,
+Xa trần mã túc quý giả thú.  
+The dust of carriages and the hooves of horses, pursuits of the rich,
 
 酒盞花枝貧者緣  
 Jiǔ zhǎn huā zhī pín zhě yuán  
-While wine cups and flower branches are the joys of the poor.
+Tửu trản hoa chi bần giả duyên.  
+Wine cups and flower branches, joys of the poor.
 
 若將富貴比貧賤  
 Ruò jiāng fùguì bǐ pínjiàn  
+Nhược tương phú quý tỉ bần tiện.  
 If wealth and poverty were compared,
 
 一在平地一在天  
 Yī zài píngdì yī zài tiān  
+Nhất tại bình địa, nhất tại thiên.  
 One is on the ground, the other in the heavens.
 
 若將貧賤比車馬  
 Ruò jiāng pínjiàn bǐ chē mǎ  
+Nhược tương bần tiện tỉ xa mã.  
 If poverty were compared to carriages and horses,
 
 他得驅馳我得閑  
 Tā dé qūchí wǒ dé xián  
+Tha đắc khu trì, ngã đắc nhàn.  
 They get to race around, while I gain leisure.
 
 別人笑我忒瘋癲  
 Biérén xiào wǒ tè fēngdiān  
+Biệt nhân tiếu ngã thắc phong điên. 
 Others laugh at me for being too crazy,
 
 我笑他人看不穿  
 Wǒ xiào tārén kàn bù chuān  
-But I laugh at them for not seeing through it all.
+Ngã tiếu tha nhân khán bất xuyên.  
+But I laugh at them for not seeing it through.
 
 不見五陵豪傑墓  
 Bù jiàn wǔ líng háojié mù  
+Bất kiến Ngũ Lăng Hào Kiệt mộ.  
 Do you not see the Wuling tombs?
 
 無花無酒鋤作田  
-Wú huā wú jiǔ chú zuò tián  
-no flowers no wine, now a plowing fields.
+Wú huā wú jiǔ chú zuò tián   
+Vô hoa, vô tửu, sừu tá điền   
+no flowers no wine, becoming plowing fields.
