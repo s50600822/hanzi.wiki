@@ -41,12 +41,12 @@ Forget life and death, lost in the struggling life.
 不求英雄 万世名   
 bù qiú yīng xióng wàn shì míng  
 Bất cầu anh hùng vạn thế danh   
-I do not seek to be a hero with eternal fame.  
+Seek not to be a hero with eternal fame 
 
 但求知己 同路行   
 dàn qiú zhī jǐ tóng lù xíng   
 đãn cầu tri kỉ đồng lộ hành  
-I only wish for a soulmate to walk the same path.  
+but a soulmate on the journey.  
 
 心如冰雪 肩若蝶   
 xīn rú bīng xuě jiān ruò dié   
