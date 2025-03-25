@@ -81,12 +81,12 @@ They get to race around, I've got to be carefree.
 別人笑我忒瘋癲  
 Biérén xiào wǒ tè fēngdiān  
 Biệt nhân tiếu ngã thắc phong điên.  
-Others laugh at me for being too crazy,
+Others laugh at me for being insane,
 
 我笑他人看不穿  
 Wǒ xiào tārén kàn bù chuān  
 Ngã tiếu tha nhân khán bất xuyên.   
-But I laugh at them for not seeing it through.
+I laugh at them for not seeing it through.
 
 不見五陵豪傑墓  
 Bù jiàn wǔ líng háojié mù  
