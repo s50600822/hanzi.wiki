@@ -6,7 +6,7 @@ Young dude lifts his face, towards the moonlight.
 人们笑他狂妄 人怎可不一样  
 Rénmen xiào tā kuángwàng rén zěn kě bù yīyàng  
 nhân môn tiếu tha cuồng vọng nhân chẩm khả bất nhất dạng  
-People laugh at his arrogance. How could people not be different?  
+People laugh at his arrogance. How could people be different?  
 
 白衣过泥潭 怎敢说不染  
 Báiyī guò nítán zěn gǎn shuō bù rǎn  
