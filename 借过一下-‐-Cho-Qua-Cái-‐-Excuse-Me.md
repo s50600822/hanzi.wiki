@@ -11,7 +11,7 @@ People laugh at his arrogance. How could people be different?
 白衣过泥潭 怎敢说不染  
 Báiyī guò nítán zěn gǎn shuō bù rǎn  
 bạch y quá nê đàm chẩm cảm thuyết bất nhiễm  
-A white robe passes through a muddy swamp, how could it not get stained?  
+passed through a muddy swamp in white robe, I dare not claim without stain?  
 
 但凡银两有价 谁能真潇洒  
 Dànfán yínliǎng yǒu jià shuí néng zhēn xiāosǎ  
@@ -96,7 +96,7 @@ White robes crossing the swamp, romance in the midst of worldliness.
 知心有所爱 不更改  
 Zhīxīn yǒu suǒ ài bù gēnggǎi  
 tri tâm hữu sở ái bất canh cải  
-The heart knows its love, and will not change.  
+The heart knows its love, that won't change.  
 
 人见过明暗 若天真犹在  
 Rén jiànguò míng àn ruò tiānzhēn yóu zài  
