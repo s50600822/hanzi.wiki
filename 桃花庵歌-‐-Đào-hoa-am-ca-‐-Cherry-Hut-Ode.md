@@ -76,7 +76,7 @@ If poverty were compared to carriages and horses,
 他得驅馳我得閑  
 Tā dé qūchí wǒ dé xián  
 Tha đắc khu trì, ngã đắc nhàn.  
-They get to race around, while I gain leisure.
+They get to race around, I've got to be carefree.
 
 別人笑我忒瘋癲  
 Biérén xiào wǒ tè fēngdiān  
