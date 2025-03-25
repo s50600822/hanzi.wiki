@@ -91,12 +91,16 @@ But I laugh at them for not seeing it through.
 不見五陵豪傑墓  
 Bù jiàn wǔ líng háojié mù  
 Bất kiến Ngũ Lăng Hào Kiệt mộ  
-Do you not see the Wuling tombs?
+Do you not see the Wuling tombs(***)?
 
 無花無酒鋤作田  
 Wú huā wú jiǔ chú zuò tián   
 Vô hoa, vô tửu, sừu tá điền   
-no flowers, no wine, becoming plowing fields. (Similar to Ozymandias once a conqueror who built monuments that's now, just sands: https://www.youtube.com/watch?v=sPlSH6n37ts)
+no flowers, no wine, becoming plowing fields. 
+
+
+
+(***) Similar to Ozymandias once a conqueror who built monuments that's now, just sands: https://www.youtube.com/watch?v=sPlSH6n37ts
 
 
 https://www.youtube.com/watch?v=uz0pO1lk4Uk
