@@ -80,12 +80,12 @@ They get to race around, while I gain leisure.
 
 別人笑我忒瘋癲  
 Biérén xiào wǒ tè fēngdiān  
-Biệt nhân tiếu ngã thắc phong điên. 
+Biệt nhân tiếu ngã thắc phong điên.  
 Others laugh at me for being too crazy,
 
 我笑他人看不穿  
 Wǒ xiào tārén kàn bù chuān  
-Ngã tiếu tha nhân khán bất xuyên.  
+Ngã tiếu tha nhân khán bất xuyên.   
 But I laugh at them for not seeing it through.
 
 不見五陵豪傑墓  
