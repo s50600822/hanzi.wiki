@@ -1,17 +1,17 @@
 心有磐石 山有林   
 xīn yǒu pán shí shān yǒu lín  
 Tâm hữu bàn thạch sơn hữu lâm   
-The heart is like a rock, the mountains have forests.  
+Heart carries conviction. Mountains house forests.  
 
 天有烟雨 风有云   
 tiān yǒu yān yǔ fēng yǒu yún   
 thiên hữu yên vũ phong hữu vân  
-The sky has misty rain, the wind has clouds.  
+Sky with misty rain. Wind with clouds.  
 
 弓箭有弦 难为琴   
 gōng jiàn yǒu xián nán wéi qín   
 cung tiễn hữu huyện  
-A bow has its string, though itself not an instrument.  
+A bow has its string, though not quite an instrument.  
 
 秋风画扇 笛声轻   
 qiū fēng huà shàn dí shēng qīng  
