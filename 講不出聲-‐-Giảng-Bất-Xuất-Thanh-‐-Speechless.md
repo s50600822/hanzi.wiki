@@ -4,7 +4,7 @@ Who hasn’t desired to have it all?
 
 誰人無攻於心計 的 理由  
 seoi4 jan4 mou4 gung1 jyu1 sam1 gai3 dik1 lei5 jau4  
-Who has no reason to scheme?  
+Who has not their reason to scheme?  
 
 平凡人生 天真過後 要怎麼走  
 ping4 faan4 jan4 sang1 tin1 zan1 gwo3 hau6 jiu3 zam2 mo1 zau2  
