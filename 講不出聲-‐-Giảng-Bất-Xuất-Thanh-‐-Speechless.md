@@ -68,7 +68,7 @@ For a moment I've got frightened.
 
 於是   才遺忘本性  
 jyu1 si6 coi4 wai4 mong4 bun2 sing3  
-hence, I mislaid my true nature.  
+Hence, I mislaid my true nature.  
 
 誰人能甘心 一世一個人  
 seoi4 jan4 nang4 gam1 sam1 jat1 sai3 jat1 go3 jan4  
@@ -80,7 +80,7 @@ How does one qualify to love?
 
 誠惶誠恐 只得我是 明白我  
 sing4 wong4 sing4 hung2 zi2 dak1 ngo5 si6 ming4 baak6 ngo5  
-honestly fearfully, only myself know.  
+Honestly fearfully, only myself know.  
 
 快樂時 抱著時  
 faai3 lok6 si4 pou5 zoek6 si4  
@@ -88,7 +88,7 @@ When happiness is here, embracing each other
 
 那是至死不渝朋友  
 naa5 si6 zi3 sei2 bat1 jyu4 pang4 jau5  
-that’s friendship until death.  
+That’s friendship until death.  
 
 決裂時 你為何以為再拖一會  
 kyut3 lit6 si4 nei5 wai4 ho4 ji5 wai4 zoi3 to1 jat1 wui2  
@@ -124,7 +124,7 @@ Let myself wake up startled in the middle of the night.
 
 我只不過偶爾受了驚  
 ngo5 zi2 bat1 gwo3 ngau5 ji5 sau6 liu5 ging1  
-for a moment I've got frightened.  
+For a moment I've got frightened.  
 
 於是 才遺忘本性  
 jyu1 si6 coi4 wai4 mong4 bun2 sing3  
