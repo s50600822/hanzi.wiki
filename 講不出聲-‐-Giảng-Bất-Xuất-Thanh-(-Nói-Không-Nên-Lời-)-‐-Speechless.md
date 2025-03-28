@@ -44,7 +44,7 @@ Even amidst great splendor, one should remember.
 
 有幾多掌聲也是 孤清  
 jau5 gei2 do1 zoeng2 sing1 jaa5 si6 gu1 cing1  
-No matter how many applauses you gathered, you are still alone.  
+No matter how much applause you gathered, you are still alone  
 
 你只可聽到我大笑聲  
 nei5 zi2 ho2 teng1 dou2 ngo5 daai6 siu3 sing1  
@@ -104,7 +104,7 @@ Even amidst great splendor, one should remember.
 
 有幾多掌聲也是 孤清  
 jau5 gei2 do1 zoeng2 sing1 jaa5 si6 gu1 cing1  
-No matter how many applauses you gathered, you are still alone.  
+No matter how much applause you gathered, you are still alone   
 
 你只可聽到我大笑聲  
 nei5 zi2 ho2 teng1 dou2 ngo5 daai6 siu3 sing1  
