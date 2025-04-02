@@ -56,7 +56,7 @@ who can escape
 岁月的凌辱  
 suì yuè de líng rǔ  
 tuế nguyệt đích lăng nhục   
-The humiliation of time  
+years of humiliation   
 
 落花掩盖了  
 luò huā yǎn gài le  
