@@ -101,7 +101,7 @@ not to reject even regrets
 然后我也不认输  
 rán hòu wǒ yě bù rèn shū  
 Nhiên hậu ngã dã bất nhận thua  
-I won’t accept defeat     
+I will never accept defeat     
 
 慢慢咀嚼着苍生的苦  
 màn màn jǔ jué zhe cāng shēng de kǔ  
