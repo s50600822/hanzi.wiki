@@ -90,27 +90,27 @@ silently building a lake in my heart
 
 接受所有悲情的礼物  
 jiē shòu suǒ yǒu bēi qíng de lǐ wù  
-Tiếp thu sở hữu bi tình đích lễ vật  
+tiếp thu sở hữu bi tình đích lễ vật  
 accepting all the pain as gifts  
 
 连遗憾也不敢辜负  
 lián yí hàn yě bù gǎn gū fù  
-Liên di hám dã bất cảm cô phụ   
+liên di hám dã bất cảm cô phụ   
 not to reject even regrets  
 
 然后我也不认输  
 rán hòu wǒ yě bù rèn shū  
-Nhiên hậu ngã dã bất nhận thua  
+nhiên hậu ngã dã bất nhận thua  
 I will never accept defeat     
 
 慢慢咀嚼着苍生的苦  
 màn màn jǔ jué zhe cāng shēng de kǔ  
-Mạn mạn tứ tước trước thương sinh đích khổ   
+mạn mạn tứ tước trước thương sinh đích khổ   
 gradually eating up all suffering of life
 
 走过寒冬香依旧如故  
 zǒu guò hán dōng xiāng yī jiù rú gù  
-Tẩu quá hàn đông hương y cựu như cố.  
+tẩu quá hàn đông hương y cựu như cố.  
 passing through winter, the fragrance remains
 
 等春色再晕染归途  
