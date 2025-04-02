@@ -83,8 +83,8 @@ rán hòu wǒ jiù xiào zhe kū
 nhiên hậu ngã tựu tiếu trước khóc  
 eventually I smile at the tears
 
-默默在心里筑一个湖  
-mò mò zài xīn lǐ zhù yī gè hú 
+默默在 心里 筑 一个湖  
+mò mò zài xīn lǐ zhù yī gè hú  
 mạc mạc tại tâm lí trúc nhất cá(i) hồ  
 silently building a lake in my heart  
 
