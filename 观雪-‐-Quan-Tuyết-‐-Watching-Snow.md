@@ -120,8 +120,7 @@ wait for spring color to dye the way home
 
 啦啦啦啦啦啦啦啦啦  
 lā lā lā lā lā lā lā lā lā  
-(Chorus)  
-
+  
 走过寒冬香依旧如故  
 zǒu guò hán dōng xiāng yī jiù rú gù  
 tẩu quá hàn đông hương y cựu như cố   
