@@ -75,22 +75,22 @@ How will I
 
 面对那么多围堵  
 miàn duì nà me duō wéi dǔ  
-diện đối bao nhiêu đa vây đồ
+diện đối bao nhiêu đa vây đồ  
 face so many obstacles  
 
 然后我就笑着哭  
 rán hòu wǒ jiù xiào zhe kū  
-nhiên hậu ngã tựu tiếu trước khóc 
+nhiên hậu ngã tựu tiếu trước khóc  
 eventually I smile at the tears
 
 默默在心里筑一个湖  
 mò mò zài xīn lǐ zhù yī gè hú 
-mạc mạc tại tâm lí trúc nhất cá(i) hồ 
+mạc mạc tại tâm lí trúc nhất cá(i) hồ  
 silently building a lake in my heart  
 
 接受所有悲情的礼物  
 jiē shòu suǒ yǒu bēi qíng de lǐ wù  
-Tiếp thu sở hữu bi tình đích lễ vật
+Tiếp thu sở hữu bi tình đích lễ vật  
 accepting all the pain as gifts  
 
 连遗憾也不敢辜负  
