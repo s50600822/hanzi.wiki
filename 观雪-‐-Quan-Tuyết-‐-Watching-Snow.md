@@ -20,7 +20,7 @@ Blurry path ahead
 
 月光知道  
 yuè guāng zhī dào  
-nguyệt quang tri đạo 
+nguyệt quang tri đạo  
 moonlight understand  
 
 我所有的企图  
