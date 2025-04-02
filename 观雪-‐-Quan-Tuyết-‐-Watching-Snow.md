@@ -40,7 +40,7 @@ to left a note in your heart
 
 漫天的雪  
 màn tiān de xuě  
-mãn thiên đích tuyết 
+mãn thiên đích tuyết  
 snow covering sky       
 
 经过亘古  
