@@ -1,11 +1,11 @@
 飘落的雪  
 piāo luò de xuě  
-Phiêu lạc đích tuyết.   
+Phiêu lạc đích tuyết    
 Falling snow  
 
 寒冷刺骨  
 hán lěng cì gǔ  
-Hàn lãnh thích cốt. 
+Hàn lãnh thích cốt  
 Chilling to the bone  
 
 叹一口气  
@@ -25,7 +25,7 @@ moonlight understand
 
 我所有的企图  
 wǒ suǒ yǒu de qǐ tú  
-ngã sở hữu đích xí đồ. 
+ngã sở hữu đích xí đồ   
 my intentions  
 
 不过是在  
