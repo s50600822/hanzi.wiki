@@ -30,7 +30,7 @@ my intentions
 
 不过是在  
 bú guò shì zài  
-bất quá thị tại 
+bất quá thị tại  
 It’s just 
 
 你心口写一页书  
