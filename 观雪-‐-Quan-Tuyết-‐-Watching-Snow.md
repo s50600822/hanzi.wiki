@@ -110,12 +110,12 @@ gradually eating up all suffering of life
 
 走过寒冬香依旧如故  
 zǒu guò hán dōng xiāng yī jiù rú gù  
-tẩu quá hàn đông hương y cựu như cố.  
+tẩu quá hàn đông hương y cựu như cố   
 passing through winter, the fragrance remains
 
 等春色再晕染归途  
 děng chūn sè zài yūn rǎn guī tú  
-Đãi xuân sắc tái vựng nhiễm quy đồ  
+đãi xuân sắc tái vựng nhiễm quy đồ  
 wait for spring color to dye the way home  
 
 啦啦啦啦啦啦啦啦啦  
