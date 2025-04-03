@@ -91,7 +91,7 @@ Waving my sword, questioning the heavens, fearing no challenge.
 Li huyền tiễn lực bạt Ngũ Nhạc, xung phá cửu tiêu vân thiên.  
 The released arrow pierces the Five Peaks, breaking through the nine levels of Heaven.
 
-策马扬鞭 何惧迷途艰险 
+策马扬鞭 何惧迷途艰险  
 sách mã giương biên, hà cụ mị đồ gian hiểm.  
 Spurring my horse, cracking my whip, I fear neither the path nor its dangers.
 
