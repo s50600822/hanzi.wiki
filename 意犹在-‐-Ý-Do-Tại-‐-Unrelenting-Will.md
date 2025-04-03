@@ -114,7 +114,7 @@ Changing new saddle as I sigh, thoughts racing endlessly under the heavens.
 
 照当空但觉寒  
 Chiếu đương không đảm quang hàn   
-Even under the shining sky and bitter cold
+Under the shining sky and bitter cold
 
 枯木归兮飞燕绕梁前  
 Khô mục quy hề, phi yến rảo lương tiền   
@@ -128,20 +128,21 @@ Iron armor brings no warmth against autumn's chill; the moonlight touches the ea
 
 满腔 豪情 落尘庭院  
 Mãn xoang hào tình lạc tiêm đình viện  
-A chest full of lofty ambitions now settles in a dusty courtyard.
+A chest full of lofty ambitions now settles in a dusty courtyard.  
 
 
 只待追 马 扬 鞭  
 Chỉ đợi truy mã giương biên.  
-Just one desire - to spur the horse and crack the whip.
+Just one desire - to spur the horse and crack the whip.  
 
 雁 归去来 意犹在  
-nhạn quy khứ lai, ý do tại. 
+nhạn quy khứ lai, ý do tại.  
 The geese comes and goes; The spirit remains  
 
 雁 归去来 意犹在  
-nhạn quy khứ lai, ý do tại. 
-The geese comes and goes; The spirit remains  
+nhạn quy khứ lai, ý do tại.  
+The geese comes and goes;  
+The spirit remains  
 
 
 https://www.youtube.com/watch?v=Fo4YDpI_L4s
