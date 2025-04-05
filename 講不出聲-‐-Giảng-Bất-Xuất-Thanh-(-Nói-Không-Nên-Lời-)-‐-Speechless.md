@@ -91,7 +91,7 @@ hence, I mislaid my true nature.
 誰人能甘心 一世一個人  
 seoi4 jan4 nang4 gam1 sam1 jat1 sai3 jat1 go3 jan4  
 thuỳ nhân năng cam tâm  nhất thế nhất cá nhân   
-who can actually spend a life time loving one person?  
+who actually spend a lifetime loving one person?  
 
 如何才得資格可愛人  
 jyu4 ho4 coi4 dak1 zi1 gaak3 ho2 oi3 jan4  
