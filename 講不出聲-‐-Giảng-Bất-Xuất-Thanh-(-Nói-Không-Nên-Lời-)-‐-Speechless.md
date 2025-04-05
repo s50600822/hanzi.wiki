@@ -50,10 +50,12 @@ give you more time?
 
 即使多風光都要清醒  
 zik1 si2 do1 fung1 gwong1 dou1 jiu3 cing1 sing2  
+tức sử đa phong quang đô yêu thanh tỉnh.   
 even amidst great splendor, one should remember.  
 
 有幾多掌聲也是 孤清  
 jau5 gei2 do1 zoeng2 sing1 jaa5 si6 gu1 cing1  
+hữu mấy đa chưởng thanh dã thị cô thanh    
 no matter how much applause you gathered, you are still alone  
 
 你只可聽到我大笑聲  
