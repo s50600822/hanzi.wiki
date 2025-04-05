@@ -99,9 +99,9 @@ như hà tài đắc trị cách khả ái nhân
 how does one qualify to love?  
 
 誠惶誠恐 只得我是 明白我  
-sing4 wong4 sing4 hung2 zi2 dak1 ngo5 si6 ming4 baak6 ngo5 
-thành hoảng thành khủng chỉ đích ngã thị minh bạch ngã    
-honestly fearfully, only myself know.  
+sing4 wong4 sing4 hung2 zi2 dak1 ngo5 si6 ming4 baak6 ngo5  
+thành hoàng thành khủng chỉ đích ngã thị minh bạch ngã    
+honestly, fearfully, only myself know.  
 
 快樂時 抱著時  
 faai3 lok6 si4 pou5 zoek6 si4  
