@@ -69,7 +69,7 @@ khóc lệ dã vị phóng thanh
 my tears are always silent.  
 
 講不出聲 講不出聲  
-gong2 bat1 ceot1 sing1 gong2 bat1 ceot1 sing1
+gong2 bat1 ceot1 sing1 gong2 bat1 ceot1 sing1  
 giảng bất xuất thanh (x2)  
 I have no word, can’t find the word.  
 
