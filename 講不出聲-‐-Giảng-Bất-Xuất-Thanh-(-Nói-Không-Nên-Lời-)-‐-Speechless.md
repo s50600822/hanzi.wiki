@@ -105,7 +105,7 @@ honestly fearfully, only myself know.
 
 快樂時 抱著時  
 faai3 lok6 si4 pou5 zoek6 si4  
-khoái lạc thời ủng giả thời 
+khoái lạc thời ủng giả thời  
 when happiness is here, embracing each other  
 
 那是至死不渝朋友  
