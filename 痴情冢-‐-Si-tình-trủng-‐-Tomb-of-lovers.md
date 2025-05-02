@@ -10,7 +10,7 @@ Sky with misty rain. Wind with clouds.
 
 弓箭有弦 难为琴   
 gōng jiàn yǒu xián nán wéi qín   
-cung tiễn hữu huyện  
+cung tiễn hữu huyền, nan vi cầm    
 A bow has its string, though not quite an instrument.  
 
 秋风画扇 笛声轻   
