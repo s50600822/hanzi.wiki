@@ -86,7 +86,7 @@ can I once more tightly hold your hands
 逆天道 拂尽星落 倾覆 我心 中 仙魔  
 nì tiān dào fú jìn xīng luò qīng fù wǒ xīn zhōng xiān mó  
 nghịch thiên đạo phất tẫn tinh lạc khuynh phục ngã tâm trung tiên ma  
-defy the heaven, sweep away fallen stars — overwhelming every conviction  
+defy the heaven, sweep away fallen stars, overwhelming every conviction  
 
 宿命丛生枷锁 梦道以破 去挣脱  
 sù mìng cóng shēng jiā suǒ mèng dào yǐ pò qù zhēng tuō  
@@ -105,7 +105,7 @@ transcending reincarnations for our eyes to meet again even just for a moment
 
 片刻 也值得  
 piàn kè     yě zhí dé  
-phiến-khắc  dã trị đắc  
+phiến khắc  dã trị đắc  
 A moment   would still do  
 
 
