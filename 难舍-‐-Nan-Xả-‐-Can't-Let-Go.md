@@ -106,7 +106,7 @@ transcending reincarnations for our eyes to meet again even just for a moment
 片刻 也值得  
 piàn kè     yě zhí dé  
 phiến khắc  dã trị đắc  
-A moment   would still do  
+a moment   would still do  
 
 
 https://www.youtube.com/watch?v=-AyQDd3nOVM
