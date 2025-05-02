@@ -70,7 +70,7 @@ The evening breeze sways for a moment, the figure in red easily distinguished
 
 难得你 奋不顾身 陪我一世浮沈  
 Nándé nǐ fèn bù gù shēn, péi wǒ yīshì fú shěn  
-Nan đắc nĩ phấn bất cố thân  
+Nan đắc nĩ phấn bất cố thân, bồi ngã nhất thế phù trầm  
 How you throw yourself forward without care, accompanying me through a lifetime of ups and downs.  
 
 愁绪无分寸 心事如皱纹  
