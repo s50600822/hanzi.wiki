@@ -21,7 +21,7 @@ Heaven imposes its own principle, who could fantasise escaping
 辗转 几世的 寻找或漂泊  
 zhǎn zhuǎn jǐ shì de xún zhǎo huò piāo bó  
 triển chuyển mấy thế đích tầm trảo hoặc phiêu bạc  
-Wandering through several lifetimes, seeking then drifting.  
+Wandering through several lifetimes, seeking then drifting  
 
 怎抓不住 梦中人 指尖那温热  
 zěn zhuā bù zhù mèng zhōng rén zhǐ jiān nà wēn rè  
@@ -31,82 +31,82 @@ Why can’t I reach the warmth of her fingers
 你在身侧 予我 孤身撼动天意的执着  
 nǐ zài shēn cè yǔ wǒ gū shēn hàn dòng tiān yì de zhí zhuó  
 nhĩ tại thân trắc tự ngã cô thân hám động thiên ý đích chấp chước  
-You by my side — give me the resolve to defy destiny.  
+You by my side — give me the resolve to defy destiny  
 
 所幸心意 曾磊落言说  
 suǒ xìng xīn yì céng lěi luò yán shuō  
 sở hạnh tâm ý từng lỗi lạc ngôn thuyết  
-Fortunately, feelings were once spoken with clarity.  
+Fortunately, feelings were once spoken with clarity  
 
 所憾未执手看过长街焰火  
 suǒ hàn wèi zhí shǒu kàn guò cháng jiē yàn huǒ  
 sở hám vị chấp thủ khán quá trường nhai yên hoả  
-Sadly, we never held hands to watch fireworks on the long street.  
+Sadly, we never held hands to watch fireworks on the long street  
 
 粉碎规则  
 fěn suì guī zé  
 Phấn toái quy tắc  
-Crushing the rules.  
+Crushing the rules  
 
 能否换我 破宿命漩涡  
 néng fǒu huàn wǒ pò sù mìng xuán wō  
 Năng phủ hoàn ngã phá túc mệnh tuyền qua  
-Can I trade myself to break storm of fate?  
+Can I trade myself to break storm of fate  
 
 奔向你 在这一刻  
 bēn xiàng nǐ zài zhè yī kè  
 Bôn phương nhĩ tại giá nhất khắc  
-Fly toward you in this moment.  
+Fly toward you in this moment  
 
 逆天道争因果 以身斩风波  
 nì tiān dào zhēng yīn guǒ yǐ shēn zhǎn fēng bō  
 nghịch thiên đạo tranh nhân quả dĩ thân trảm phong ba  
-Defy heaven, karma — with my body cutting through the storm.  
+defy heaven, karma — with my body cutting through the storm  
 
 此去轮回踏破 唤你眼底 星河  
 cǐ qù lún huí tà pò huàn nǐ yǎn dǐ xīng hé  
 thử khứ luân hồi đạp phá hoàn nhĩ nhãn đáy tinh hà  
-Shatter reincarnation to call forth the galaxy in your eyes.  
+shatter reincarnation to call forth the galaxy in your eyes  
 
 愿折 万次 入梦的心火  
 yuàn zhé wàn cì rù mèng de xīn huǒ  
 nguyện chiết vạn thứ nhập mộng đích tâm hoả  
-Willing to break my heart’s fire a thousand times just to dream of you.  
+willing to break my heart’s fire a thousand times just to dream of you  
 
 若 魂魄肯漂泊  
 ruò hún pò kěn piāo bó  
 nhược hồn phách khẳng phiêu bạc  
-If my soul is willing to drift,  
+If my soul is willing to drift  
 
 能否将你双手 再紧握  
 néng fǒu jiāng nǐ shuāng shǒu zài jǐn wò  
 năng phủ tương nhĩ song thủ tái khẩn ác  
-Can I once more tightly hold your hands?  
+Can I once more tightly hold your hands  
 
 逆天道 拂尽星落 倾覆 我心 中 仙魔  
 nì tiān dào fú jìn xīng luò qīng fù wǒ xīn zhōng xiān mó  
 nghịch thiên đạo phất tẫn tinh lạc khuynh phục ngã tâm trung tiên ma  
-Defy the heaven, sweep away fallen stars — overwhelming every conviction.  
+Defy the heaven, sweep away fallen stars — overwhelming every conviction  
 
 宿命丛生枷锁 梦道以破 去挣脱  
 sù mìng cóng shēng jiā suǒ mèng dào yǐ pò qù zhēng tuō  
 túc mệnh tòng sinh gia toả mộng đạo dĩ phá khứ tranh đoạt  
-Break the dream path to escape the shackles of fate.  
+Break the dream path to escape the shackles of fate  
 
 因果 皆可舍 唯有你 最难舍  
 yīn guǒ jiē kě shě wéi yǒu nǐ zuì nán shě  
 nhân quả giai khả xả duy hữu nhĩ tối nan xả  
-All cause and effect can be forsaken — only you are the hardest to let go.  
+All cause and effect can be forsaken, only you I absolutely won't  
 
 轮回 跨过 能与你再 凝 眸片刻  
 lún huí kuà guò néng yǔ nǐ zài níng móu piàn kè  
 Luân hồi khoá quá năng dữ nhĩ tái ngưng mâu phiến khắc  
-Across reincarnations, if I can gaze at you again, even just a moment.  
+transcending reincarnations for our eyes to meet again even just for a moment 
 
 片刻 也值得  
 piàn kè     yě zhí dé  
 phiến-khắc  dã trị đắc  
-A moment   would still do.  
+A moment   would still do  
 
 
 https://www.youtube.com/watch?v=-AyQDd3nOVM
