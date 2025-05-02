@@ -61,7 +61,7 @@ fly toward you in this moment
 逆天道争因果 以身斩风波  
 nì tiān dào zhēng yīn guǒ yǐ shēn zhǎn fēng bō  
 nghịch thiên đạo tranh nhân quả dĩ thân trảm phong ba  
-defy heaven, karma — with my body cutting through the storm  
+challenge heaven, defy karma, with my body cutting through the storm  
 
 此去轮回踏破 唤你眼底 星河  
 cǐ qù lún huí tà pò huàn nǐ yǎn dǐ xīng hé  
