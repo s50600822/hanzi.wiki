@@ -6,12 +6,12 @@ Let go. Flickering light, misty waves, enigmatic karma disperse into the paintin
 若 宿命陨落 换这一刻 梦 斑驳  
 ruò sù mìng yǔn luò huàn zhè yī kè mèng bān bó  
 nhược túc mệnh vẫn lạc  hoán  giá nhất khắc mộng ban bác  
-If destiny falls, in exchange for this moment of a mottled dream  
+if destiny falls, in exchange for this moment of a mottled dream  
 
 山川失色 凋零后融成江河  
 shān chuān shī sè diāo líng hòu róng chéng jiāng hé  
 sơn xuyên thất sắc điêu linh hậu dung thành giang hà  
-Mountains and rivers lose their color, fading and merging into rivers  
+mountains and rivers lose their color, fading and merging into rivers  
 
 天道自证其说 谁可妄自解脱  
 tiān dào zì zhèng qí shuō shéi kě wàng zì jiě tuō  
@@ -36,27 +36,27 @@ You by my side — give me the resolve to defy destiny
 所幸心意 曾磊落言说  
 suǒ xìng xīn yì céng lěi luò yán shuō  
 sở hạnh tâm ý từng lỗi lạc ngôn thuyết  
-Fortunately, feelings were once spoken with clarity  
+fortunately, I was able to express my feeling clearly  
 
 所憾未执手看过长街焰火  
 suǒ hàn wèi zhí shǒu kàn guò cháng jiē yàn huǒ  
 sở hám vị chấp thủ khán quá trường nhai yên hoả  
-Sadly, we never held hands to watch fireworks on the long street  
+sadly, we never held hands to watch fireworks on the boulevard  
 
 粉碎规则  
 fěn suì guī zé  
-Phấn toái quy tắc  
-Crushing the rules  
+phấn toái quy tắc  
+crushing every rules  
 
 能否换我 破宿命漩涡  
 néng fǒu huàn wǒ pò sù mìng xuán wō  
-Năng phủ hoàn ngã phá túc mệnh tuyền qua  
-Can I trade myself to break storm of fate  
+năng phủ hoàn ngã phá túc mệnh tuyền qua  
+can I trade myself to break storm of fate  
 
 奔向你 在这一刻  
 bēn xiàng nǐ zài zhè yī kè  
-Bôn phương nhĩ tại giá nhất khắc  
-Fly toward you in this moment  
+bôn phương nhĩ tại giá nhất khắc  
+fly toward you in this moment  
 
 逆天道争因果 以身斩风波  
 nì tiān dào zhēng yīn guǒ yǐ shēn zhǎn fēng bō  
@@ -81,12 +81,12 @@ If my soul is willing to drift
 能否将你双手 再紧握  
 néng fǒu jiāng nǐ shuāng shǒu zài jǐn wò  
 năng phủ tương nhĩ song thủ tái khẩn ác  
-Can I once more tightly hold your hands  
+can I once more tightly hold your hands  
 
 逆天道 拂尽星落 倾覆 我心 中 仙魔  
 nì tiān dào fú jìn xīng luò qīng fù wǒ xīn zhōng xiān mó  
 nghịch thiên đạo phất tẫn tinh lạc khuynh phục ngã tâm trung tiên ma  
-Defy the heaven, sweep away fallen stars — overwhelming every conviction  
+defy the heaven, sweep away fallen stars — overwhelming every conviction  
 
 宿命丛生枷锁 梦道以破 去挣脱  
 sù mìng cóng shēng jiā suǒ mèng dào yǐ pò qù zhēng tuō  
@@ -96,11 +96,11 @@ Break the dream path to escape the shackles of fate
 因果 皆可舍 唯有你 最难舍  
 yīn guǒ jiē kě shě wéi yǒu nǐ zuì nán shě  
 nhân quả giai khả xả duy hữu nhĩ tối nan xả  
-All cause and effect can be forsaken, only you I absolutely won't  
+all cause and effect can be forsaken, only you I absolutely won't  
 
 轮回 跨过 能与你再 凝 眸片刻  
 lún huí kuà guò néng yǔ nǐ zài níng móu piàn kè  
-Luân hồi khoá quá năng dữ nhĩ tái ngưng mâu phiến khắc  
+luân hồi khoá quá năng dữ nhĩ tái ngưng mâu phiến khắc  
 transcending reincarnations for our eyes to meet again even just for a moment 
 
 片刻 也值得  
