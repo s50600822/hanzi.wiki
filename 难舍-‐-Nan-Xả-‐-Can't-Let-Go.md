@@ -11,7 +11,7 @@ if destiny falls, in exchange for this moment of a mottled dream
 山川失色 凋零后融成江河  
 shān chuān shī sè diāo líng hòu róng chéng jiāng hé  
 sơn xuyên thất sắc điêu linh hậu dung thành giang hà  
-mountains and rivers lose their color, fading and merging into rivers  
+mountains and rivers lose their color, sorrow melting into rivers  
 
 天道自证其说 谁可妄自解脱  
 tiān dào zì zhèng qí shuō shéi kě wàng zì jiě tuō  
@@ -26,12 +26,12 @@ Wandering through several lifetimes, seeking then drifting
 怎抓不住 梦中人 指尖那温热  
 zěn zhuā bù zhù mèng zhōng rén zhǐ jiān nà wēn rè  
 chẩm trảo bất trụ mộng trung nhân chỉ tiêm nà ôn nhiệt  
-Why can’t I reach the warmth of her fingers  
+why can’t I reach the warmth of her fingers  
 
 你在身侧 予我 孤身撼动天意的执着  
 nǐ zài shēn cè yǔ wǒ gū shēn hàn dòng tiān yì de zhí zhuó  
 nhĩ tại thân trắc tự ngã cô thân hám động thiên ý đích chấp chước  
-You by my side — give me the resolve to defy destiny  
+you by my side — give me the resolve to defy destiny  
 
 所幸心意 曾磊落言说  
 suǒ xìng xīn yì céng lěi luò yán shuō  
