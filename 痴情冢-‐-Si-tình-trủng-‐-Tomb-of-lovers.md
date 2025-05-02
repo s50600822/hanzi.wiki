@@ -55,7 +55,7 @@ The heart is as pure as ice and snow, shoulders as light as a butterfly.
 
 是非对错 无凭借   
 shì fēi duì cuò wú píng jiè  
-Thị phi đấi thác vô bằng tá   
+Thị-phi đối-thác vô bằng tá   
 Right-wrong, good-evil, can’t lean on.  
 
 今生缘浅 与君别   
