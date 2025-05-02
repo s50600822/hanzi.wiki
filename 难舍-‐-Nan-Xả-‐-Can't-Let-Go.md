@@ -21,7 +21,7 @@ Heaven imposes its own principle, who could fantasise escaping
 辗转 几世的 寻找或漂泊  
 zhǎn zhuǎn jǐ shì de xún zhǎo huò piāo bó  
 triển chuyển mấy thế đích tầm trảo hoặc phiêu bạc  
-Wandering through several lifetimes, seeking then drifting  
+wandering through several lifetimes, seeking then drifting  
 
 怎抓不住 梦中人 指尖那温热  
 zěn zhuā bù zhù mèng zhōng rén zhǐ jiān nà wēn rè  
