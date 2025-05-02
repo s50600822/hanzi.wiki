@@ -26,17 +26,17 @@ moonlight understand
 我所有的企图  
 wǒ suǒ yǒu de qǐ tú  
 ngã sở hữu đích xí đồ   
-my intentions  
+my concealed intentions  
 
 不过是在  
 bú guò shì zài  
 bất quá thị tại  
-It’s just 
+For the moment, it’s just 
 
 你心口写一页书  
 nǐ xīn kǒu xiě yī yè shū  
 nhĩ tâm khẩu tả nhất hiệt thư   
-to left a note in your heart  
+to leave a note in your heart  
 
 漫天的雪  
 màn tiān de xuě  
