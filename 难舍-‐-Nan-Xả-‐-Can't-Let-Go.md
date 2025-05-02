@@ -91,7 +91,7 @@ defy the heaven, sweep away fallen stars, overwhelming every conviction
 宿命丛生枷锁 梦道以破 去挣脱  
 sù mìng cóng shēng jiā suǒ mèng dào yǐ pò qù zhēng tuō  
 túc mệnh tòng sinh gia toả mộng đạo dĩ phá khứ tranh đoạt  
-Break the dream path to escape the shackles of fate  
+knowing the shackle of fate, dream of liberation, struggle to break the chain   
 
 因果 皆可舍 唯有你 最难舍  
 yīn guǒ jiē kě shě wéi yǒu nǐ zuì nán shě  
