@@ -11,7 +11,7 @@ if destiny falls, in exchange for this moment of a mottled dream
 山川失色 凋零后融成江河  
 shān chuān shī sè diāo líng hòu róng chéng jiāng hé  
 sơn xuyên thất sắc điêu linh hậu dung thành giang hà  
-mountains and rivers lose their color, sorrow melting into rivers  
+mountains and rivers lose their color, sorrows forming a river  
 
 天道自证其说 谁可妄自解脱  
 tiān dào zì zhèng qí shuō shéi kě wàng zì jiě tuō  
