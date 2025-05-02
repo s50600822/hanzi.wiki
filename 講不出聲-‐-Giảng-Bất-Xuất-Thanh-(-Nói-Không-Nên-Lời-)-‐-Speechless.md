@@ -31,7 +31,7 @@ unforgettable times must come to an end, leaving only me behind.
 快樂時 抱著時  
 faai3 lok6 si4 pou5 zoek6 si4  
 khoái lạc thời ủng giả thời  
-when happiness is here, embracing each other  
+In time of happiness, embracing each other  
 
 那是至死不渝  朋友  
 naa5 si6 zi3 sei2 bat1 jyu4 pang4 jau5  
