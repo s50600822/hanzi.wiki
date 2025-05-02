@@ -5,27 +5,28 @@ Let go. Flickering light, misty waves, enigmatic karma disperse into the paintin
 
 若 宿命陨落 换这一刻 梦 斑驳  
 ruò sù mìng yǔn luò huàn zhè yī kè mèng bān bó  
-nhược túc mệnh vẫn lạc  hoán  giá nhất khắc mộng ban bác  
-if destiny falls, in exchange for this moment of a mottled dream  
+nhược túc mệnh vẫn lạc hoán  giá nhất khắc mộng ban bác  
+should destiny befalls in exchange for this moment of a shattered dream  
 
 山川失色 凋零后融成江河  
 shān chuān shī sè diāo líng hòu róng chéng jiāng hé  
 sơn xuyên thất sắc điêu linh hậu dung thành giang hà  
-mountains and rivers lose their color, sorrows forming a river  
+mountains and rivers lose their colors, enough sorrows to form a river.
+
 
 天道自证其说 谁可妄自解脱  
 tiān dào zì zhèng qí shuō shéi kě wàng zì jiě tuō  
 thiên đạo tự chỉnh kì thuyết, thuỳ khả vọng tự giải thoát  
-Heaven imposes its own principle, who could fantasise escaping  
+Heaven imposes its own principles, who could fantasise escaping  
 
 辗转 几世的 寻找或漂泊  
 zhǎn zhuǎn jǐ shì de xún zhǎo huò piāo bó  
 triển chuyển mấy thế đích tầm trảo hoặc phiêu bạc  
-wandering through several lifetimes, seeking then drifting  
+battling through several lifetimes, seeking then drifting  
 
 怎抓不住 梦中人 指尖那温热  
 zěn zhuā bù zhù mèng zhōng rén zhǐ jiān nà wēn rè  
-chẩm trảo bất trụ mộng trung nhân chỉ tiêm nà ôn nhiệt  
+chẩm trảo bất trụ mộng-trung-nhân chỉ tiêm nà ôn nhiệt  
 why can’t I reach the warmth of her fingers  
 
 你在身侧 予我 孤身撼动天意的执着  
