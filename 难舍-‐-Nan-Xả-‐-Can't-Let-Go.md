@@ -1,7 +1,7 @@
-舍  明灭烟波 渺渺因果   散入水墨  
-shě  míng miè yān bō miǎo miǎo yīn guǒ   sàn rù shuǐ mò  
-Xả.    Minh diệt yên ba miểu miểu nhân quả    tán nhập thuỷ mạc  
-Let go. Flickering light, misty waves, enigmatic karma disperse into the painting.  
+舍      明灭烟波 渺渺因果   散入水墨  
+shě     míng miè yān bō miǎo miǎo yīn guǒ   sàn rù shuǐ mò  
+Xả.     Minh diệt yên ba miểu miểu nhân quả    tán nhập thuỷ mạc  
+Let go. Flickering light, misty waves, enigmatic karma disperse into the painting  
 
 若 宿命陨落 换这一刻 梦 斑驳  
 ruò sù mìng yǔn luò huàn zhè yī kè mèng bān bó  
@@ -11,7 +11,7 @@ If destiny falls, in exchange for this moment of a mottled dream
 山川失色 凋零后融成江河  
 shān chuān shī sè diāo líng hòu róng chéng jiāng hé  
 sơn xuyên thất sắc điêu linh hậu dung thành giang hà  
-Mountains and rivers lose their color, fading and merging into rivers.  
+Mountains and rivers lose their color, fading and merging into rivers  
 
 天道自证其说 谁可妄自解脱  
 tiān dào zì zhèng qí shuō shéi kě wàng zì jiě tuō  
@@ -107,4 +107,7 @@ Across reincarnations, if I can gaze at you again, even just a moment.
 piàn kè     yě zhí dé  
 phiến-khắc  dã trị đắc  
 A moment   would still do.  
+
+
+https://www.youtube.com/watch?v=-AyQDd3nOVM
 
