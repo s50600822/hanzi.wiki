@@ -41,7 +41,7 @@ fortunately, I was able to express my feeling clearly
 所憾未执手看过长街焰火  
 suǒ hàn wèi zhí shǒu kàn guò cháng jiē yàn huǒ  
 sở hám vị chấp thủ khán quá trường nhai yên hoả  
-sadly, we never held hands to watch fireworks on the boulevard  
+sadly, we yet to hold hands watching fireworks on the boulevard  
 
 粉碎规则  
 fěn suì guī zé  
