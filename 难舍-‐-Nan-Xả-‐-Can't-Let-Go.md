@@ -36,7 +36,7 @@ you by my side — give me the resolve to defy destiny
 所幸心意 曾磊落言说  
 suǒ xìng xīn yì céng lěi luò yán shuō  
 sở hạnh tâm ý từng lỗi lạc ngôn thuyết  
-fortunately, I was able to express my feeling clearly  
+fortunately, I was able to express my feeling openly  
 
 所憾未执手看过长街焰火  
 suǒ hàn wèi zhí shǒu kàn guò cháng jiē yàn huǒ  
