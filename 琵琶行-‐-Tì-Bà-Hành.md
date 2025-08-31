@@ -39,24 +39,26 @@
 其間旦暮聞何物？杜鵑啼血猿哀鳴。
 春江花朝秋月夜，往往取酒還獨傾。
 豈無山歌與村笛？嘔啞嘲哳難爲聽。
-今夜聞君琵琶語，如聽仙樂耳暫明。
-Kim dạ văn quân tỳ bà ngữ, như thính tiên nhạc nhĩ tạm minh This night, your music, like listening to the sounds of an angel
+  
 
-莫辭更坐彈一曲，爲君翻作《琵琶行》。
-Mạc từ cánh tọa đàn nhất khúc, Vị quân phiên tác "Tỳ Bà Hành".
-Just one more song, for you I compose “Pipa Xing”
+今夜聞君琵琶語，如聽仙樂耳暫明。  
+Kim dạ văn quân tỳ bà ngữ, như thính tiên nhạc nhĩ tạm minh This night, your music, like listening to the sounds of an angel  
 
-感我此言良久立，卻坐促弦弦轉急。
-Cảm ngã thử ngôn lương cửu lập, Khước tọa xúc huyền huyền chuyển cấp.
-Touched by the words,  sitting down, she quickly played, a different tune
+莫辭更坐彈一曲，爲君翻作《琵琶行》。  
+Mạc từ cánh tọa đàn nhất khúc, Vị quân phiên tác "Tỳ Bà Hành".  
+Just one more song, for you I compose “Pipa Xing”  
 
-悽悽不似向前聲，滿座重聞皆掩泣。
-Thê thê bất tự hướng tiền thanh, Mãn tọa trùng văn giai yểm khấp.
-Tune turned heartbreaking, unlike prior. All the guests silently sobbed
+感我此言良久立，卻坐促弦弦轉急。  
+Cảm ngã thử ngôn lương cửu lập, Khước tọa xúc huyền huyền chuyển cấp.  
+Touched by the words,  sitting down, she quickly played, a different tune  
 
-座中泣下誰最多？江州司馬青衫溼。
-Tọa trung khấp hạ thùy tối đa? Giang Châu Tư mã thanh sam thấp.
-Who wept the most, among the audience? Sima JiangZhou’s sleeves all soaked…
+悽悽不似向前聲，滿座重聞皆掩泣。  
+Thê thê bất tự hướng tiền thanh, Mãn tọa trùng văn giai yểm khấp.  
+Tune turned heartbreaking, unlike prior. All the guests silently sobbed  
+
+座中泣下誰最多？江州司馬青衫溼。  
+Tọa trung khấp hạ thùy tối đa? Giang Châu Tư mã thanh sam thấp.  
+Who wept the most, among the audience? Sima JiangZhou’s sleeves all soaked…  
 
 
 https://www.youtube.com/watch?v=HkhqK_SX4JU
