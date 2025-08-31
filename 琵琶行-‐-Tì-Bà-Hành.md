@@ -42,7 +42,8 @@
   
 
 今夜聞君琵琶語，如聽仙樂耳暫明。  
-Kim dạ văn quân tỳ bà ngữ, như thính tiên nhạc nhĩ tạm minh This night, your music, like listening to the sounds of an angel  
+Kim dạ văn quân tỳ bà ngữ, như thính tiên nhạc nhĩ tạm minh   
+This night, your music, like listening to the sounds of an angel   
 
 莫辭更坐彈一曲，爲君翻作《琵琶行》。  
 Mạc từ cánh tọa đàn nhất khúc, Vị quân phiên tác "Tỳ Bà Hành".  
