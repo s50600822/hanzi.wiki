@@ -1,7 +1,7 @@
 少年扬起脸庞 前往他的月亮  
 Shàonián yáng qǐ liǎn páng qiánwǎng tā de yuèliàng  
 thiếu niên giương khởi liễn bàng tiền vãng tha đích nguyệt lượng  
-Young dude lifts his face, towards the moonlight.  
+Young one lifts his face, towards the moonlight.  
 
 人们笑他狂妄 人怎可不一样  
 Rénmen xiào tā kuángwàng rén zěn kě bù yīyàng  
@@ -11,12 +11,12 @@ People laugh at his arrogance. How could people be different?
 白衣过泥潭 怎敢说不染  
 Báiyī guò nítán zěn gǎn shuō bù rǎn  
 bạch y quá nê đàm chẩm cảm thuyết bất nhiễm  
-passed through a muddy swamp in white robe, I dare not claim without stain?  
+passed through a muddy swamp in white suit, I dare not claim without stain?  
 
 但凡银两有价 谁能真潇洒  
 Dànfán yínliǎng yǒu jià shuí néng zhēn xiāosǎ  
 đãn phàm ngân lượng hữu giá thuỳ năng chân tiêu sái  
-If money has value, who can truly be carefree?  
+Given money has value, who can truly be carefree?  
 
 少年爬上城墙 去见他的月亮  
 Shàonián pá shàng chéngqiáng qù jiàn tā de yuèliàng  
@@ -26,7 +26,7 @@ The dude climbs the city wall, to see his moon.
 破碎几次心脏 得来几句真相  
 Pòsuì jǐ cì xīnzàng dé lái jǐ jù zhēnxiàng  
 phá toái kì thứ tâm tạng đắc lai kì cú chân tướng  
-After several heartbreaks, a few truths are obtained.  
+After several heartbreaks, a few truths are realized.  
 
 市井或朝堂 四方皆如框  
 Shìjǐng huò cháotáng sìfāng jiē rú kuāng  
@@ -86,12 +86,12 @@ Weighing the pros and cons, still defend right from wrong.
 谢过赐教的话 路借过一下  
 Xièguò cìjiào de huà lù jièguò yīxià  
 tạ quá tứ giáo đích thuyết, lộ quá nhất hạ  
-Thanks for the lesson, but let me pass through.  
+Thanks for the lessons, but let me pass through.  
 
 白衣过泥潭 世故里浪漫  
 Báiyī guò nítán shìgù lǐ làngmàn  
 bạch y quá nê đàm, thế cố lí lãng mạn  
-White robes crossing the swamp, romance in the midst of worldliness.  
+White robes crossing the swamp, romance in ancient tales.  
 
 知心有所爱 不更改  
 Zhīxīn yǒu suǒ ài bù gēnggǎi  
